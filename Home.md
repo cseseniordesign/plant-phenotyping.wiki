@@ -1,4 +1,5 @@
 ## Plant Phenotyping Project Vision 2019-2020
+![](http://docplayer.net/docs-images/81/82758167/images/1-1.jpg)
 
 For the Holland Computing Center, plant phenotyping is a research that incorporates
 an overall evaluation of the existing workflow and code/script base and subsequent design
