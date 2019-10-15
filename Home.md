@@ -1,2 +1,7 @@
-Welcome to the plant-phenotyping wiki!
-ll
+## Plant Phenotyping Project Vision 2019-2020
+
+For the Holland Computing Center, plant phenotyping is a research that incorporates
+an overall evaluation of the existing workflow and code/script base and subsequent design
+and development to improve and enhance the productivity of high-throughput phenotyping
+community at UNL, starting with the group of Dr. James Schnable.
+
