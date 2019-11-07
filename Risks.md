@@ -26,7 +26,7 @@ Contingency/Recovery Plan: Ask the coach for help.
 
 
 
-#HCC Server could be down
+# HCC Server could be down
 
 Description: Maintenance or unexpected error could cause the HCC Server to go down delaying work time
  
@@ -54,7 +54,7 @@ Contingency/Recovery Plan: Wait patiently for the server to be fixed
  
 
 
-#Lack of documentation
+# Lack of documentation
 
 Description: Since we are already given a codebase, lack of documentation could hurt our speed and accuracy of learning the code
  
@@ -82,7 +82,7 @@ Contingency/Recovery Plan: Learn on our own or look online
 
 
 
-#Unable to increase code performance
+# Unable to increase code performance
 
 Description: Code may be optimized already or we lack the tools or knowledge to either find problems with code performance or optimize code
  
@@ -110,7 +110,7 @@ Contingency/Recovery Plan: Ask for help from experts or find a new approach
  
 
 
-#Unable to store/retrieve information directly to/from GLOBUS - Integration Obstacles
+# Unable to store/retrieve information directly to/from GLOBUS - Integration Obstacles
 
 Description: If we are not able to take the input directly from the source and return it to the source location it will create data duplicates. Since the data is very large and the Schnable Lab already is having issues with data storage, doubling the data is not possible.
 
@@ -139,7 +139,7 @@ Contingency/Recovery Plan: Contact our sponsors about alternative ways to access
 
 
 
-#Unable to generate accurate plant data - Lack of Experience with Technologies
+# Unable to generate accurate plant data - Lack of Experience with Technologies
 
 Description: Due to our unfamiliarity with opencv image processing and TensorFlow machine learning libraries, as well as, a test data set which is not highly accurate we may not be able to truly produce high accuracy output data. We need to apply these things to our predicted images to help find plant height, height to top leaf, number of leaves, and the dimensions of the plants’ inflorescence.
 
