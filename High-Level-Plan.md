@@ -1,6 +1,6 @@
 # Check point Dates
 * Release #1 – October 11th, 2019
-* Release #2 – November 8th, 2019
+* Release #2 – November 12th, 2019
 * Release #3 – December 12th, 2019
 * Release #4 – February 7th, 2020
 * Release #5 – March 20th, 2020
