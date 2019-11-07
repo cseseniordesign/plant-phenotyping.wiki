@@ -1,4 +1,4 @@
-#Lack of experience with technologies
+# Lack of experience with technologies
 
 Description: No one in the team is familiar with machine learning leading to a potentially difficult time optimizing the current program
  
