@@ -1,2 +1,2 @@
-We use pegasus for the workflow on the HCC server.
+We use pegasus for the workflow on the HCC server. The workflow currently takes multiple sets of hyperspectral images and creates a predict image for each. These predict images are outputted into the output folder.
 Users can use the workflow user guide to run the code on the HCC server.
