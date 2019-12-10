@@ -9,6 +9,10 @@ We get the height of the orange colored region which represents the stem of the 
 #### Unflowered Plant
 Here we can simply find the top and bottom of the longest contiguous orange line on the photo. Then we just subtract the top from the bottom and multiply it by our zoom ratio to get the stem height.
 
+<p align="center">
+<img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/unflowered_stem.png" alt="alt text" width="250">
+</p>
+
 #### Flowered Plant
 With a flowered plant the process is slightly different. We first find the inflorescence and take its bottom coordinates. Then we just subtract that from the bottom of the stem and multiply it by our zoom ratio again to get the flowered stem height.
 
