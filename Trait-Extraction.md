@@ -10,5 +10,6 @@ We get the height of the orange colored region which represents the stem of the 
 
 ### Inflorescence Width & Height
 We get the width and height of the purple colored region which represents the inflorescence of the sorghum.
+
 <img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/inflorescence_whole.png" alt="alt text" width="250">
 <img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/inflorescence_part.png" alt="alt text" width="250">
