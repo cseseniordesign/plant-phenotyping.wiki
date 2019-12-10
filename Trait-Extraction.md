@@ -1,8 +1,14 @@
 We use OpenCV on the predicted images in order to extract various information as these plants grow. We wrote and have added the file _trait_extraction.py_ to our repository for extracting necessary information to a .CSV output file. Currently, the only plant that we have full functionality for trait extraction is sorghum. The following are the various options for extraction.
 
 ## Plant Height
-We get the total height of the plant from the base within the pot to the  tip of the inflorescence.
+We get the total height of the plant from the base within the pot to the  tip of the inflorescence. We first get the Y coordinate of the heightest point on the plant. Then we get y coordinate from the middle of the pot. Then we calculate the distance between those two points.
 
+<p align="center">
+<img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/unflowered_plant_height.png" alt="alt text" width="250">
+</p>
+<p align="center">
+<img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/flowered_plant_height.png" alt="alt text" width="250">
+</p>
 
 ## Stem Height
 We get the height of the orange colored region which represents the stem of the sorghum.
