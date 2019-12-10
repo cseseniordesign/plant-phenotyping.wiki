@@ -7,8 +7,11 @@ We get the total height of the plant from the base within the pot to the  tip of
 ## Stem Height
 We get the height of the orange colored region which represents the stem of the sorghum.
 #### Unflowered Plant
+Here we can simply find the top and bottom of the longest contiguous orange line on the photo. Then we just subtract the top from the bottom and multiply it by our zoom ratio to get the stem height.
 
 #### Flowered Plant
+With a flowered plant the process is slightly different. We first find the inflorescence and take its bottom coordinates. Then we just subtract that from the bottom of the stem and multiply it by our zoom ratio again to get the flowered stem height.
+
 
 ## Inflorescence Height & Width 
 We get the width and height of the purple colored region which represents the inflorescence of the sorghum.
