@@ -14,13 +14,15 @@ We get the width and height of the purple colored region which represents the in
 1. We crop the picture to a smaller window that the inflorescence is only likely to show in.
 
 2. We find only the areas in the picture with the color purple.
-
-<img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/inflorescence_part.png" alt="alt text" align="center" width="250">
-
+<p align="center">
+<img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/inflorescence_part.png" alt="alt text" width="250">
+</p>
 3. Use OpenCV functions erosion and dilution to remove the incorrectly purple areas on the picture, reducing the noise.
 
 4. Draw rectangular contours around the area and use these positions to calculate the height and width of the inflorescence.
 
 5. Pass the values of the height & width of the inflorescence to a dictionary and return the highest values.
 
-<img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/inflorescence_whole.png" alt="alt text" align="center" width="250">
+<p align="center">
+<img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/inflorescence_whole.png" alt="alt text" width="250">
+</p>
