@@ -1,0 +1,1 @@
+We use OpenCV on the predicted images in order to extract various information as these plants grow. We use TraitExtraction.py in order to get:
