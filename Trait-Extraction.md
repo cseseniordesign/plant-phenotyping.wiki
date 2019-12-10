@@ -5,9 +5,7 @@ We get the total height of the plant from the base within the pot to the  tip of
 
 <p align="center">
 <img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/unflowered_plant_height.png" alt="alt text" width="250">
-</p>
-<p align="center">
-<img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/flowered_plant_height.png" alt="alt text" width="250">
+<img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/flowerd_plant_height.png" alt="alt text" width="250">
 </p>
 
 ## Stem Height
