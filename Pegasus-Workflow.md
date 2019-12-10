@@ -1,7 +1,7 @@
 We use Pegasus for the workflow on the HCC server. The workflow currently takes multiple sets of hyperspectral images and creates a predict image for each using code from <https://github.com/freemao/schnablelab>. These predict images are run through trait extraction python code that extracts the inflorescence height, inflorescence width, stem height, and plant height from each of the images and outputs them on to a .csv file for that plant. The .csv file is run through a visualization python code that outputs four graphs for each plant onto a .png file.
 
 Here is a workflow diagram illustrating what is above (file names are used as examples):
-![](https://github.com/cseseniordesign/plant-phenotyping/blob/master/Workflow%20Diagram.png)
+![](https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/Workflow%20Diagram.png)
 
 
 Users can use the workflow user guide to run the code on the HCC server that is located on the root directory of the repository.
