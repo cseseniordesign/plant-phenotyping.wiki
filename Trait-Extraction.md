@@ -6,7 +6,9 @@ We get the total height of the plant from the base within the pot to the  tip of
 
 ## Stem Height
 We get the height of the orange colored region which represents the stem of the sorghum.
+#### Unflowered Plant
 
+#### Flowered Plant
 
 ## Inflorescence Height & Width 
 We get the width and height of the purple colored region which represents the inflorescence of the sorghum.
