@@ -15,7 +15,7 @@ We get the width and height of the purple colored region which represents the in
 
 2. We find only the areas in the picture with the color purple.
 
-<img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/inflorescence_part.png" alt="alt text" width="250">
+<img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/inflorescence_part.png" alt="alt text" align="center" width="250">
 
 3. Use OpenCV functions erosion and dilution to remove the incorrectly purple areas on the picture, reducing the noise.
 
@@ -23,8 +23,4 @@ We get the width and height of the purple colored region which represents the in
 
 5. Pass the values of the height & width of the inflorescence to a dictionary and return the highest values.
 
-
-
-
-
-<img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/inflorescence_whole.png" alt="alt text" width="250">
+<img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/inflorescence_whole.png" alt="alt text" align="center" width="250">
