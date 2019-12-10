@@ -16,6 +16,9 @@ Here we can simply find the top and bottom of the longest contiguous orange line
 #### Flowered Plant
 With a flowered plant the process is slightly different. We first find the inflorescence and take its bottom coordinates. Then we just subtract that from the bottom of the stem and multiply it by our zoom ratio again to get the flowered stem height.
 
+<p align="center">
+<img src="https://github.com/cseseniordesign/plant-phenotyping/blob/master/illustrations/flowered_stem.png" alt="alt text" width="250">
+</p>
 
 ## Inflorescence Height & Width 
 We get the width and height of the purple colored region which represents the inflorescence of the sorghum.
