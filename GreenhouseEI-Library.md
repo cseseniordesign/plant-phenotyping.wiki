@@ -1,0 +1,1 @@
+The GreenhouseEI(extract information) library contains three functions that are info, unzip, and preprocess. You can import the module in python code, or just directly use this in the command line. You can find more information on https://github.com/cseseniordesign/plant-phenotyping/tree/master/library
