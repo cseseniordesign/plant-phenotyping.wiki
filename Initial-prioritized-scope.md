@@ -7,7 +7,6 @@ Create a workflow and a user guide for the project, so users can use the workflo
 Using image processing to get the height and weight of inflorescence, plant height, and stem height. Draw the growth graph.
 ## Release 4
 Create a workflow that converts the 3-Dimensional data into 2-dimensional. Addressable by date and line (each day + line = 1 zip file).  
-
 Create a library that can access any file within the zip file.
 Input to the library will be Date, Line, Images requested, the output will be numpy array or png.
 # Business Requirement: 
