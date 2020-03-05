@@ -11,3 +11,9 @@ Create a library that can access any file within the zip file.
 Input to the library will be Date, Line, Images requested, the output will be numpy array or png.
 # Business Requirement: 
 N/A
+## Release 5
+1. Improve input robustness of the GreenhouseEI library. 
+2. Update the workflow. Predict Workflow now makes use of library to extract numpy arrays from the compressed dataset. Predict Workflow now clusters the zip2np and predict jobs into groups of 50. Zip Workflow now clusters zip jobs into a group of 50.
+3. Update the library so that it can work with two kinds of datasets.
+4. Continuous integration and unit test on Travis CI.
+
