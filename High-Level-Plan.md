@@ -4,7 +4,7 @@
 * Release #3 – December 12th, 2019
 * Release #4 – February 4th, 2020
 * Release #5 – March 10th, 2020
-* Release #6 – April 17th, 2020
+* Release #6 – April 21th, 2020
 * SD Showcase – May 1st, 2020 (9:30AM-12:00PM)
 * End of Project – May 8th, 2020
 
