@@ -5,7 +5,7 @@
 * Release #4 – February 4th, 2020
 * Release #5 – March 10th, 2020
 * Release #6 – April 21th, 2020
-* SD Showcase – May 5th, 2020 (9:30AM-12:00PM)
+* SD Showcase – May 5th, 2020
 * End of Project – May 8th, 2020
 
 # Iteration Structure
