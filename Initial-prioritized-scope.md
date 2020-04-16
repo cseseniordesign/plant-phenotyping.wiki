@@ -14,7 +14,7 @@ Input to the library will be Date, Line, Images requested, the output will be nu
 2. Update the workflow. Predict Workflow now makes use of the library to extract numpy arrays from the compressed dataset. Predict Workflow now clusters the zip2np and predict jobs into groups of 50. Zip Workflow now clusters zip jobs into a group of 50.
 3. Update the library so that it can work with two kinds of datasets.
 4. Continuous integration and unit test on Travis CI.
-## Release 5
+## Release 6
 1. Integrate the project into Schnable Lab’s repository.
 2. Design a poster for the showcase.
 3. Write an abstract about optimize plant phenotyping based on the Pegasus workflow.
