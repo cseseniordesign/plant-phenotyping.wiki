@@ -1,10 +1,10 @@
-# Check point Dates
+# Checkpoint Dates
 * Release #1 – October 11th, 2019
 * Release #2 – November 12th, 2019
 * Release #3 – December 12th, 2019
 * Release #4 – February 4th, 2020
 * Release #5 – March 10th, 2020
-* Release #6 – April 21th, 2020
+* Release #6 – April 21st, 2020
 * SD Showcase – May 5th, 2020
 * End of Project – May 8th, 2020
 
