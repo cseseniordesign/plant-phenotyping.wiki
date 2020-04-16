@@ -10,3 +10,5 @@ community at UNL, starting with the group of Dr. James Schnable.
 
 If you are looking for meeting notes or shared files, they can be found on Box. 
 https://unl.account.box.com/
+
+This repository has been integrated into schnablelab as requested by the Holland Computing Center Sponsors. You can find our project here: https://github.com/freemao/schnablelab
